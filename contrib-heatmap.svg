@@ -41,7 +41,7 @@
 <rect x="66" y="122" width="11" height="11" rx="2" fill="#161b22"><title>2025-12-20 - Contribution level 0</title></rect>
 <rect x="80" y="38" width="11" height="11" rx="2" fill="#161b22"><title>2025-12-21 - Contribution level 0</title></rect>
 <rect x="80" y="52" width="11" height="11" rx="2" fill="#161b22"><title>2025-12-22 - Contribution level 0</title></rect>
-<rect x="80" y="66" width="11" height="11" rx="2" fill="#006d32"><title>2025-12-23 - Contribution level 2</title></rect>
+<rect x="80" y="66" width="11" height="11" rx="2" fill="#0e4429"><title>2025-12-23 - Contribution level 1</title></rect>
 <rect x="80" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2025-12-24 - Contribution level 0</title></rect>
 <rect x="80" y="94" width="11" height="11" rx="2" fill="#161b22"><title>2025-12-25 - Contribution level 0</title></rect>
 <rect x="80" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2025-12-26 - Contribution level 0</title></rect>
@@ -185,15 +185,15 @@
 <rect x="360" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-13 - Contribution level 0</title></rect>
 <rect x="360" y="94" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-14 - Contribution level 0</title></rect>
 <rect x="360" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-15 - Contribution level 0</title></rect>
-<rect x="360" y="122" width="11" height="11" rx="2" fill="#006d32"><title>2026-05-16 - Contribution level 2</title></rect>
+<rect x="360" y="122" width="11" height="11" rx="2" fill="#0e4429"><title>2026-05-16 - Contribution level 1</title></rect>
 <rect x="374" y="38" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-17 - Contribution level 0</title></rect>
 <rect x="374" y="52" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-18 - Contribution level 0</title></rect>
-<rect x="374" y="66" width="11" height="11" rx="2" fill="#006d32"><title>2026-05-19 - Contribution level 2</title></rect>
+<rect x="374" y="66" width="11" height="11" rx="2" fill="#0e4429"><title>2026-05-19 - Contribution level 1</title></rect>
 <rect x="374" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-20 - Contribution level 0</title></rect>
-<rect x="374" y="94" width="11" height="11" rx="2" fill="#26a641"><title>2026-05-21 - Contribution level 3</title></rect>
+<rect x="374" y="94" width="11" height="11" rx="2" fill="#006d32"><title>2026-05-21 - Contribution level 2</title></rect>
 <rect x="374" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-22 - Contribution level 0</title></rect>
 <rect x="374" y="122" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-23 - Contribution level 0</title></rect>
-<rect x="388" y="38" width="11" height="11" rx="2" fill="#39d353"><title>2026-05-24 - Contribution level 4</title></rect>
+<rect x="388" y="38" width="11" height="11" rx="2" fill="#006d32"><title>2026-05-24 - Contribution level 2</title></rect>
 <rect x="388" y="52" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-25 - Contribution level 0</title></rect>
 <rect x="388" y="66" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-26 - Contribution level 0</title></rect>
 <rect x="388" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-05-27 - Contribution level 0</title></rect>
@@ -214,7 +214,7 @@
 <rect x="416" y="94" width="11" height="11" rx="2" fill="#161b22"><title>2026-06-11 - Contribution level 0</title></rect>
 <rect x="416" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-06-12 - Contribution level 0</title></rect>
 <rect x="416" y="122" width="11" height="11" rx="2" fill="#161b22"><title>2026-06-13 - Contribution level 0</title></rect>
-<rect x="430" y="38" width="11" height="11" rx="2" fill="#006d32"><title>2026-06-14 - Contribution level 2</title></rect>
+<rect x="430" y="38" width="11" height="11" rx="2" fill="#0e4429"><title>2026-06-14 - Contribution level 1</title></rect>
 <rect x="430" y="52" width="11" height="11" rx="2" fill="#161b22"><title>2026-06-15 - Contribution level 0</title></rect>
 <rect x="430" y="66" width="11" height="11" rx="2" fill="#161b22"><title>2026-06-16 - Contribution level 0</title></rect>
 <rect x="430" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-06-17 - Contribution level 0</title></rect>
@@ -225,12 +225,12 @@
 <rect x="444" y="52" width="11" height="11" rx="2" fill="#161b22"><title>2026-06-22 - Contribution level 0</title></rect>
 <rect x="444" y="66" width="11" height="11" rx="2" fill="#161b22"><title>2026-06-23 - Contribution level 0</title></rect>
 <rect x="444" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-06-24 - Contribution level 0</title></rect>
-<rect x="444" y="94" width="11" height="11" rx="2" fill="#39d353"><title>2026-06-25 - Contribution level 4</title></rect>
+<rect x="444" y="94" width="11" height="11" rx="2" fill="#006d32"><title>2026-06-25 - Contribution level 2</title></rect>
 <rect x="444" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-06-26 - Contribution level 0</title></rect>
 <rect x="444" y="122" width="11" height="11" rx="2" fill="#161b22"><title>2026-06-27 - Contribution level 0</title></rect>
 <rect x="458" y="38" width="11" height="11" rx="2" fill="#161b22"><title>2026-06-28 - Contribution level 0</title></rect>
 <rect x="458" y="52" width="11" height="11" rx="2" fill="#161b22"><title>2026-06-29 - Contribution level 0</title></rect>
-<rect x="458" y="66" width="11" height="11" rx="2" fill="#006d32"><title>2026-06-30 - Contribution level 2</title></rect>
+<rect x="458" y="66" width="11" height="11" rx="2" fill="#0e4429"><title>2026-06-30 - Contribution level 1</title></rect>
 <rect x="458" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-07-01 - Contribution level 0</title></rect>
 <rect x="458" y="94" width="11" height="11" rx="2" fill="#161b22"><title>2026-07-02 - Contribution level 0</title></rect>
 <rect x="458" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-07-03 - Contribution level 0</title></rect>
@@ -308,7 +308,7 @@
 <rect x="612" y="38" width="11" height="11" rx="2" fill="#161b22"><title>2026-09-13 - Contribution level 0</title></rect>
 <rect x="612" y="52" width="11" height="11" rx="2" fill="#161b22"><title>2026-09-14 - Contribution level 0</title></rect>
 <rect x="612" y="66" width="11" height="11" rx="2" fill="#161b22"><title>2026-09-15 - Contribution level 0</title></rect>
-<rect x="612" y="80" width="11" height="11" rx="2" fill="#006d32"><title>2026-09-16 - Contribution level 2</title></rect>
+<rect x="612" y="80" width="11" height="11" rx="2" fill="#0e4429"><title>2026-09-16 - Contribution level 1</title></rect>
 <rect x="612" y="94" width="11" height="11" rx="2" fill="#161b22"><title>2026-09-17 - Contribution level 0</title></rect>
 <rect x="612" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-09-18 - Contribution level 0</title></rect>
 <rect x="612" y="122" width="11" height="11" rx="2" fill="#161b22"><title>2026-09-19 - Contribution level 0</title></rect>
@@ -345,7 +345,7 @@
 <rect x="682" y="66" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-20 - Contribution level 0</title></rect>
 <rect x="682" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-21 - Contribution level 0</title></rect>
 <rect x="682" y="94" width="11" height="11" rx="2" fill="#39d353"><title>2026-10-22 - Contribution level 4</title></rect>
-<rect x="682" y="108" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-23 - Contribution level 2</title></rect>
+<rect x="682" y="108" width="11" height="11" rx="2" fill="#0e4429"><title>2026-10-23 - Contribution level 1</title></rect>
 <rect x="682" y="122" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-24 - Contribution level 0</title></rect>
 <rect x="696" y="38" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-25 - Contribution level 0</title></rect>
 <rect x="696" y="52" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-26 - Contribution level 0</title></rect>
@@ -363,7 +363,7 @@
 <rect x="710" y="122" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-07 - Contribution level 0</title></rect>
 <rect x="724" y="38" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-08 - Contribution level 0</title></rect>
 <rect x="724" y="52" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-09 - Contribution level 0</title></rect>
-<rect x="724" y="66" width="11" height="11" rx="2" fill="#39d353"><title>2026-11-10 - Contribution level 4</title></rect>
+<rect x="724" y="66" width="11" height="11" rx="2" fill="#26a641"><title>2026-11-10 - Contribution level 3</title></rect>
 <rect x="724" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-11 - Contribution level 0</title></rect>
 <rect x="724" y="94" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-12 - Contribution level 0</title></rect>
 <rect x="724" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-13 - Contribution level 0</title></rect>
@@ -386,4 +386,6 @@
 <rect x="766" y="52" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-30 - Contribution level 0</title></rect>
 <rect x="766" y="66" width="11" height="11" rx="2" fill="#39d353"><title>2026-12-01 - Contribution level 4</title></rect>
 <rect x="766" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-02 - Contribution level 0</title></rect>
+<rect x="766" y="94" width="11" height="11" rx="2" fill="#39d353"><title>2026-12-03 - Contribution level 4</title></rect>
+<rect x="766" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-04 - Contribution level 0</title></rect>
 </svg>
